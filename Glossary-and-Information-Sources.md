@@ -12,4 +12,6 @@ All of these fields, except for the date and time, can be later edited when the 
 
 **[Gliffy](https://gliffy.com/ "Giffy")**: An online diagram editor that we use to make the mockup and storyboard diagrams
 
+**License**: InTheMood is license under GNU General Public License v3.0. You can get a copy of the license [here](https://www.gnu.org/licenses/gpl-3.0.en.html). If you want a quick summary of the license you can find that on [https://choosealicense.com/licenses/gpl-3.0/](https://choosealicense.com/licenses/gpl-3.0/)
+
 
