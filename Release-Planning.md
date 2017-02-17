@@ -1,0 +1,34 @@
+* **Goal for Part 3 deadline** (27 Febuary 2017, 4:00 PM):
+  - [ ] Address any TA feedback on project part 2
+  - [ ] Object-Oriented Analysis
+  - [ ] Design
+  - [ ] UML Diagram
+  - [ ] Runnable unit tests for model classes
+
+* **Goal for Part 4 deadline** (13 March 2017, 4:00 PM):
+  1. Complete the following use cases:
+    - [ ] UserFirstTimeLogin
+    - [ ] ExistingUserLogin
+    - [ ] UserLogsNewMode
+    - [ ] UserViewMoodHistory
+    - [ ] UserEditsExistsMood
+    - [ ] UserDeletesExistingMood
+  2. Complete the following views/stories
+    - [ ] User Login
+    - [ ] New User
+    - [ ] Main User
+    - [ ] My Moods
+    - [ ] Add/Edit Mood
+    - [ ] View Friend Mood Profile (Should be similar to View Mood)
+    - [ ] My Friends
+
+* **Goal for Part 5 deadline** (3 April 2017, 4:00 PM):
+  1. Complete the following use cases:
+    - [ ] UserViewMoodMap
+    - [ ] UserFindFriends/RequestFollow
+    - [ ] UserGrantFollowPermission
+  2. Complete the following views/stories
+    - [ ] Mood Map
+    - [ ] Find Friends
+    - [ ] Friend Requests
+    
