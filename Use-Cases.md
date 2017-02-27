@@ -45,31 +45,35 @@
 |      | 2. User will fill in the information for their mood, including:
 |      | &nbsp;&nbsp;&nbsp;&nbsp;a. Selecting the mood from a dropdown list. Mood options include: anger, confusion,    disgust, fear, happiness, sadness, shame, and surprise.
 |      | &nbsp;&nbsp;&nbsp;&nbsp;b.Entering textual information about what triggered the mood (max 20characters)
-|      | &nbsp;&nbsp;&nbsp;&nbsp;c. Take a picture using the user’s phone camera that will be saved and associated with this mood
-|      | &nbsp;&nbsp;&nbsp;&nbsp;d. Identify the social situation of the mood from a dropdown list i.e alone, with one other person, with a small group (2-several people) or in a crowd
-|      | &nbsp;&nbsp;&nbsp;&nbsp;e. User selects whether or not they want to geotag their mood
+|      | &nbsp;&nbsp;&nbsp;&nbsp;c. Take a picture using the user’s phone camera that will be saved and associated with this mood. Image should be under 65536 bytes in size.
+|      | &nbsp;&nbsp;&nbsp;&nbsp;d. Identify the social situation of the mood from a dropdown list i.e alone, with one other person, with a small group (2-several people) or in a crowd.
+|      | &nbsp;&nbsp;&nbsp;&nbsp;e. User selects whether or not they want to geotag their mood. An option to either use the user’s current location or to manually select a location by rendering a map of the area when “select mood location” is pressed. The user can then drop a pin for the location of that particular mood.
 |      | 3. User will select button to save mood and will be taken to “My Moods” screen which will include their newly added mood
+|      | 4. If mood added while offline, changes should be synchronized once user is online again. |
 | Extras | - User is able to tag other InTheMood users in their moods |
 |        | - User is able to add photos already saved on their phone to the mood |
 
-**4. User View Mood History**
+**4. View Mood History**
 
-| Use Case Name | UserViewMoodHistory |
+| Use Case Name | ViewMoodHistory |
 | ------------- | ------------------- |
 | Participating Actors | InTheMood User |
-| Goal | Display filterable history of the User’s logged moods to the user |
+| Goal | Display filterable history of the User’s logged moods to the user
+Covers US 01.03.01, US 01.04.01, US 01.05.01, US 04.01.01, US 04.02.01, US 04.03.01, US 04.04.01, US 06.02.01 |
 | Trigger | From the main menu, user will select “My Moods” |
-| Precondition | User is logged into their account in the App |
+| Precondition | User is logged into their account in the App and at least one mood has been logged by the user. |
 | Postcondition | User will see the moods they have logged in the system and be able to filter them by date, trigger description and mood description |
 | Flow | 1. User selects “My Moods” from the main menu
-|      | 2. User is presented with a list of the moods they have previously logged in reverse chronological order (newest at the top)
-|      | 3. User can filter list by date
-|      | &nbsp;&nbsp;&nbsp;&nbsp;a. User enters in date filter field the oldest date which they’d like to see their moods from. The list filters out moods that occurred before this date
+|      | 2. User is presented with a list of the moods they have previously logged in reverse chronological order (newest at the top). Each mood has a consistent corresponding emoticon and color.
+|      | 3. User can filter by date during the most recent week
 |      | 4. User can filter list by trigger description
 |      | &nbsp;&nbsp;&nbsp;&nbsp;a. User enters a word in the trigger description field, the list now filters out all moods that don’t contain the word in the trigger description
 |      | 5. User can filter list by mood
 |      | &nbsp;&nbsp;&nbsp;&nbsp;a. User selects from a dropdown list in a mood filter field. The list will then filter out all moods that aren’t the selected mood
-|      | 6. User can select “View on Map” to view all moods from the filtered list that have geolocation enabled. This button will take the user to the “Mood Map” view |
+|      | 6. User can select “View on Map” to view all moods from the filtered list that have geolocation enabled. This button will take the user to the “Mood Map” view 
+|      | 7. User can select a mood which will bring the user to “View Mood” activity which displays the mood details.
+|      | 8. User can also choose to edit an existing mood from the mood list. User is then brought to the “Add/Edit Mood” activity. 
+|      | Note: filters are exclusive for the time being. User cannot filter by multiple combinations of the above filters. |
 
 **5. User Edits Existing Mood**
 
