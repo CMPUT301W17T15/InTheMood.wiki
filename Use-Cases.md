@@ -75,12 +75,13 @@
 |      | 8. User can also choose to edit an existing mood from the mood list. User is then brought to the “Add/Edit Mood” activity. 
 |      | Note: filters are exclusive for the time being. User cannot filter by multiple combinations of the above filters. |
 
-**5. User Edits Existing Mood**
+**5. Edit Existing Mood**
 
-| Use Case Name | UserEditsExistingMood |
+| Use Case Name | EditExistingMood |
 | ------------- | --------------------- |
 | Participating Actors | InTheMood User |
-| Goal | Edit the information in a User’s existing mood |
+| Goal | Edit the information in a User’s existing mood 
+|      | Covers US 01.01.01, US 01.02.01, US 07.01.01 |
 | Trigger | User clicks on a mood from the “My Moods” screen |
 | Precondition | The mood already exists in the System |
 | Postcondition | The mood will remain in the System but the information in the mood will have been changed to whatever the user desires. |
@@ -91,7 +92,9 @@
 |      | &nbsp;&nbsp;&nbsp;&nbsp;b. Entering textual information about what triggered the mood (max 20characters)
 |      | &nbsp;&nbsp;&nbsp;&nbsp;c. Take a picture using the user’s phone camera that will be saved and associated with this mood
 |      | &nbsp;&nbsp;&nbsp;&nbsp;d. Identify the social situation of the mood from a dropdown list i.e alone, with one other person, with a small group (2-several people) or in a crowd
-|      | 4. User will click the “Save” button and will be taken to the “My Moods” screen where they will see their mood with the correctly edited information |
+|      | &nbsp;&nbsp;&nbsp;&nbsp;e. An option to either use the user’s current location or to manually select a location by rendering a map of the area when “select mood location” is pressed. The user can then drop a pin for the location of that particular mood. 
+|      | 4. User will click the “Save” button and will be taken to the “My Moods” screen where they will see their mood with the correctly edited information 
+|      | 5. If mood edited while offline, changes should be synchronized once user is online again. |
 
 **6. User Deletes Existing Mood**
 
