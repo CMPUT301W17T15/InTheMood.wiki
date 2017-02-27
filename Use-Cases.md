@@ -1,11 +1,13 @@
-**1. User First Time Login**
+**1. Logging In For First Time**
 
-| Use Case Name | UserFirstTimeLogin |
+| Use Case Name | LoggingInForFirstTime |
 | ------------- | ------------------ |
 | Participating Actors | InTheMood User |
-| Goal | Create InTheMood account |
+| Goal | Create InTheMood account 
+|      | Covers US 03.01.01 |
 | Trigger | Follow prompt for new user from login screen |
-| Precondition | User has a username and password in mind |
+| Precondition | 1. User has a username and password in mind 
+|              | 2. The user has access to the InTheMood app |
 | Postcondition | User will now be registered with the app and able to login |
 | Flow | 1.User opens app, app opens to login screen
 |      | 2. User selects option for new user registration
