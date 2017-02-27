@@ -59,7 +59,7 @@
 | ------------- | ------------------- |
 | Participating Actors | InTheMood User |
 | Goal | Display filterable history of the User’s logged moods to the user
-Covers US 01.03.01, US 01.04.01, US 01.05.01, US 04.01.01, US 04.02.01, US 04.03.01, US 04.04.01, US 06.02.01 |
+|      | Covers US 01.03.01, US 01.04.01, US 01.05.01, US 04.01.01, US 04.02.01, US 04.03.01, US 04.04.01, US 06.02.01 |
 | Trigger | From the main menu, user will select “My Moods” |
 | Precondition | User is logged into their account in the App and at least one mood has been logged by the user. |
 | Postcondition | User will see the moods they have logged in the system and be able to filter them by date, trigger description and mood description |
