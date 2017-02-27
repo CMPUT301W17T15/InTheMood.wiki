@@ -177,21 +177,16 @@
 |      | 7. User can select a mood which will bring the user to “View Mood” activity which displays the mood details.
 |      | Note: filters are exclusive for the time being. User cannot filter by multiple combinations of the above filters. |
 
-11. ViewMoodCalendar (“Wow” factor)
-Use Case Name
-ViewMoodCalendar
-Participating Actors
-InTheMood User
-Goal
-Provides user with a monthly calendar view of his moods. This may help the user see patterns in his mood behavior and mood triggers.
-Trigger
-Select “Mood Calendar” from the “My Moods” page
-Precondition
-User is logged into their account in the App
-Postcondition
-User will be able to view their moods in a monthly calendar format. Users will also be able to select a mood in the calendar and see it’s trigger description.
-Flow
-User selects “Mood Calendar” from the “My Moods”
-User is presented with the current month’s calendar view and all moods from that month are displayed with consistent emoticons and corresponding colors. 
-User can scroll to previous months and view moods from previous months in the same format.
-User can select a mood from the calendar and view it’s corresponding trigger description.
+**11. ViewMoodCalendar (“Wow” factor)**
+
+| Use Case Name | ViewMoodCalendar | 
+| ------------- | ---------------------|
+| Participating Actors | InTheMood User |
+| Goal | Provides user with a monthly calendar view of his moods. This may help the user see patterns in his mood behavior and mood triggers. |
+| Trigger | Select “Mood Calendar” from the “My Moods” page |
+| Precondition | User is logged into their account in the App |
+| Postcondition | User will be able to view their moods in a monthly calendar format. Users will also be able to select a mood in the calendar and see it’s trigger description. |
+| Flow | 1. User selects “Mood Calendar” from the “My Moods”
+|      | 2. User is presented with the current month’s calendar view and all moods from that month are displayed with consistent emoticons and corresponding colors. 
+|      | 3. User can scroll to previous months and view moods from previous months in the same format.
+|      | 4. User can select a mood from the calendar and view it’s corresponding trigger description. |
