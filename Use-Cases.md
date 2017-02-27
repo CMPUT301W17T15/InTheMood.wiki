@@ -157,6 +157,7 @@
 |      | 3. Once the user’s decision is made, remove the request from the “Friend Requests” page |
 
 **10. View Friend Moods**
+
 | Use Case Name | ViewFriendMoods |
 | ------------- | ------------------ |
 | Participating Actors | InTheMood User |
