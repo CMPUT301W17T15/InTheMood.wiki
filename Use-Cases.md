@@ -177,7 +177,7 @@
 |      | 7. User can select a mood which will bring the user to “View Mood” activity which displays the mood details.
 |      | Note: filters are exclusive for the time being. User cannot filter by multiple combinations of the above filters. |
 
-**11. ViewMoodCalendar (“Wow” factor)**
+**11. View Mood Calendar (“Wow” factor)**
 
 | Use Case Name | ViewMoodCalendar | 
 | ------------- | ---------------------|
