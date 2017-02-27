@@ -18,9 +18,9 @@
 | Optional Extra | User is able to add a profile picture that will be associated and displayed with their account.|
 
 
-**2. Existing User Login**
+**2. Logging In For Existing User**
 
-| Use Case Name | ExistingUserLogin |
+| Use Case Name | LoggingInForExistingUser |
 | ------------- | ----------------- |
 | Participating Actors | InTheMood User |
 | Goal | Log User into system |
@@ -31,18 +31,19 @@
 |      | 2. User enters their username and password in the appropriate fields, clicks button to login
 |      | 3. System will check for the user’s credentials, if they aren’t found user will be prompted to try logging in again or to register a new user account. If the credentials are found within the System the user will be taken to the main menu screen. |
 
-**3. User Logs New Mood**
+**3. Enter New Mood**
 
-| Use Case Name | UserLogsNewMood |
+| Use Case Name | EnterNewMood |
 | ------------- | --------------- |
 | Participating Actors | InTheMood User |
-| Goal | Allow user to enter mood information into appropriate fields and save it to the System |
+| Goal | Allow user to enter mood information into appropriate fields and save it to the System
+|      | Covers US 02.01.01, US 02.02.01, US 02.03.01, US 02.04.01, US 06.01.01, US 07.01.01 |
 | Trigger | From the main menu, user will select the “Add Mood” option |
 | Precondition | User is logged into their account and is on the main menu screen |
 | Postcondition | User will have logged a mood in the system |
 | Flow | 1. User selects “Add Mood” option from the main menu, they will be then taken to the “Edit Mood” screen
 |      | 2. User will fill in the information for their mood, including:
-|      | &nbsp;&nbsp;&nbsp;&nbsp;a. Selecting the mood from a dropdown list
+|      | &nbsp;&nbsp;&nbsp;&nbsp;a. Selecting the mood from a dropdown list. Mood options include: anger, confusion,    disgust, fear, happiness, sadness, shame, and surprise.
 |      | &nbsp;&nbsp;&nbsp;&nbsp;b.Entering textual information about what triggered the mood (max 20characters)
 |      | &nbsp;&nbsp;&nbsp;&nbsp;c. Take a picture using the user’s phone camera that will be saved and associated with this mood
 |      | &nbsp;&nbsp;&nbsp;&nbsp;d. Identify the social situation of the mood from a dropdown list i.e alone, with one other person, with a small group (2-several people) or in a crowd
