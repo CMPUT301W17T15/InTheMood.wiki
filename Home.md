@@ -7,3 +7,5 @@ Welcome to the InTheMood wiki!
 [Release Planning](https://github.com/CMPUT301W17T15/InTheMood/wiki/Release-Planning)
 
 [Glossary and Information Sources](https://github.com/CMPUT301W17T15/InTheMood/wiki/Glossary-and-Information-Sources)
+
+[UML Diagram](https://github.com/CMPUT301W17T15/InTheMood/wiki/UML-Diagram)
