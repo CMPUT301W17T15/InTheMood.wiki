@@ -9,7 +9,7 @@
   1. Complete the following use cases:
     - [ ] UserFirstTimeLogin
     - [ ] ExistingUserLogin
-    - [ ] UserLogsNewMode
+    - [ ] UserLogsNewMood
     - [ ] UserViewMoodHistory
     - [ ] UserEditsExistsMood
     - [ ] UserDeletesExistingMood
