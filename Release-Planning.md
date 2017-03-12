@@ -1,9 +1,9 @@
 * **Goal for Part 3 deadline** (27 Febuary 2017, 4:00 PM):
-  - [ ] Address any TA feedback on project part 2
-  - [ ] Object-Oriented Analysis
-  - [ ] Design
-  - [ ] UML Diagram
-  - [ ] Runnable unit tests for model classes
+  - [X] Address any TA feedback on project part 2
+  - [X] Object-Oriented Analysis
+  - [X] Design
+  - [X] UML Diagram
+  - [X] Runnable unit tests for model classes
 
 * **Goal for Part 4 deadline** (13 March 2017, 4:00 PM):
   1. Complete the following use cases:
