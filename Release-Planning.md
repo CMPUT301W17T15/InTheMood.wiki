@@ -7,8 +7,8 @@
 
 * **Goal for Part 4 deadline** (13 March 2017, 4:00 PM):
   1. Complete the following use cases:
-    - [ ] UserFirstTimeLogin
-    - [ ] ExistingUserLogin
+    - [X] UserFirstTimeLogin
+    - [X] ExistingUserLogin
     - [ ] UserLogsNewMood
     - [ ] UserViewMoodHistory
     - [ ] UserEditsExistsMood
