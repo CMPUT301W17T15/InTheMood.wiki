@@ -28,11 +28,11 @@
 
 * **Goal for Part 5 deadline** (3 April 2017, 4:00 PM):
   1. Complete the following use cases:
-    - [ ] UserViewMoodMap
+    - [x] UserViewMoodMap
     - [X] UserFindFriends/RequestFollow
     - [X] UserGrantFollowPermission
   2. Complete the following views/stories
-    - [ ] Mood Map
+    - [x] Mood Map
     - [X] Find Friends
     - [X] Friend Requests
     - [X] My Friend Moods
