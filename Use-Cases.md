@@ -184,4 +184,4 @@
 | Flow | 1. User selects “Mood Calendar” from the “My Moods”
 |      | 2. User is presented with the current month’s calendar view and all moods from that month are displayed with consistent emoticons and corresponding colors. 
 |      | 3. User can scroll to previous months and view moods from previous months in the same format.
-|      | 4. User can select a mood from the calendar and view it’s corresponding trigger description. |
+|      | 4. User can select a day on the calendar and see a list of moods that were logged on that day. |
