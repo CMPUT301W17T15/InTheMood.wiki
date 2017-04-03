@@ -28,7 +28,7 @@
 | Postcondition | User will be logged into the app and able to perform actions under their user account. |
 | Flow | 1. User opens app, app opens to the login screen.
 |      | 2. User enters their username and password in the appropriate fields, clicks button to login
-|      | 3. System will check for the user’s credentials, if they aren’t found user will be prompted to try logging in again or to register a new user account. If the credentials are found within the System the user will be taken to the main menu screen. |
+|      | 3. The system will check for the user’s credentials. If they aren’t found user will told that their credentials are incorrect. If the credentials are found within the System the user will be taken to the main menu screen. |
 
 **3. Enter New Mood**
 
