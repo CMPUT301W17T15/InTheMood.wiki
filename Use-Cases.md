@@ -14,7 +14,7 @@
 |      | 3. User enters their desired username, system will tell user if the name is already taken or not
 |      | 4. User finds and decides upon their unique username. System accepts username is it hasn’t been taken
 |      | 5. User is prompted for password, to be entered twice to ensure accuracy
-|      | 6. User submits information to the System and is taken back to the Main Menu |
+|      | 6. User submits information to the System and is taken to the Main Menu |
 
 
 **2. Logging In For Existing User**
