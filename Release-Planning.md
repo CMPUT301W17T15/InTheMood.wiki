@@ -37,8 +37,8 @@
     - [X] Friend Requests
     - [X] My Friend Moods
   3. Complete Offline/Online functionality for the following use cases:
-    - [ ] EnterNewMood
-    - [ ] EditExistingMood
-    - [ ] DeleteExistingMood 
+    - [X] EnterNewMood
+    - [X] EditExistingMood
+    - [X] DeleteExistingMood 
  
     
