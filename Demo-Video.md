@@ -1,1 +1,3 @@
-[Demo Video]: https://youtu.be/xSZOyFmleoc
+Link to demo video
+
+https://youtu.be/xSZOyFmleoc
